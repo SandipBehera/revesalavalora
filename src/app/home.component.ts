@@ -23,7 +23,7 @@ export class HomeComponent implements AfterViewInit, OnDestroy {
   private cleanup: (() => void)[] = [];
 
   readonly phone = PHONE;
-  readonly phoneDisplay = '+91 90301 45871';
+  readonly phoneDisplay = '';
   readonly whatsapp = `https://wa.me/${PHONE.replace('+', '')}?text=${encodeURIComponent("Hi, I'm interested in La Valora. Please share more details.")}`;
   readonly year = new Date().getFullYear();
 
