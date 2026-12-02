@@ -5,7 +5,7 @@ import { Router } from '@angular/router';
 import { IconComponent } from './icon.component';
 import { HttpserviceService } from './httpservice.service';
 import { User } from '../users';
-const PHONE = '+919030145871';
+const PHONE = '';
 
 @Component({
   selector: 'app-home',
